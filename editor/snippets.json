@@ -1,0 +1,12 @@
+{
+  "isbn10_check": {
+    "prefix": "isbn10_check",
+    "body": "isbn10_check(${1:digits})",
+    "description": "Isbn10 Check \u00b7 Validate ten ISBN-10 values in print order. Encode the final X as 10."
+  },
+  "Import isbn10_check": {
+    "prefix": "use_isbn10_check",
+    "body": "use vendor::isbn10_check::isbn10_check;",
+    "description": "Import the installed Isbn10 Check module"
+  }
+}

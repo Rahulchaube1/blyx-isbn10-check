@@ -1,0 +1,28 @@
+{
+  "name": "blyx-isbn10-check",
+  "displayName": "Isbn10 Check for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Validate ten ISBN-10 values in print order. Encode the final X as 10.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/isbn10_check.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-isbn10-check.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}
