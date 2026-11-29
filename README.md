@@ -6,6 +6,9 @@ Validate ten ISBN-10 values in print order. Encode the final X as 10.
 
 Data integrity, identifiers and formats · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-isbn10-check](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-isbn10-check.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-isbn10-check)
+
 ## Function
 
 ```blyx
